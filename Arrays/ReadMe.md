@@ -73,3 +73,13 @@ In this question we can solve question with two approaches\
 In this question we can solve with two approaches\
     **Approach 1** we will traverse the array and if we found the match we will shift elements to the right\
     **Approach 2** we will use two pointer and traverse the array and shift only those element which are not equal to the match value\ 
+
+## H-Index
+H-Index is a metric used to measure the research productivity and impact of a researcher based on their published research papers and the number of citation those paper receive.
+**Citation :-** A citation means giving credit to someone else's work or research when you use their information in your own work.
+Imagine:
+1. A researcher named Rahul writes a research paper about Artificial Intelligence.
+2. Another researcher named Amit reads Rahul's paper.
+3. Amit writes his own research paper and uses some information or findings from Rahul's paper.
+4. Amit mentions Rahul's paper as a reference in his research.
+This is called a citation.
